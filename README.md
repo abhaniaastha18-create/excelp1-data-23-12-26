@@ -11,76 +11,86 @@
 
 --IF and Nested IF Functions
 
-IF with AND/OR Functions
+--IF with AND/OR Functions
 
-COUNTIFS, SUMIFS, AVERAGEIFS
+--COUNTIFS, SUMIFS, AVERAGEIFS
 
-VLOOKUP and XLOOKUP
+--VLOOKUP and XLOOKUP
 
-INDEX and MATCH
+--INDEX and MATCH
 
-TEXT Functions (LEFT, FIND, UPPER, LOWER)
+--TEXT Functions (LEFT, FIND, UPPER, LOWER)
 
-XMATCH Function
+--XMATCH Function
 
-INDIRECT and OFFSET Functions
+--INDIRECT and OFFSET Functions
 
-Date and Time Functions
+--Date and Time Functions
 
-Math Functions (ROUND, CEILING, FLOOR)
+--Math Functions (ROUND, CEILING, FLOOR)
 
-FILTER Function
+--FILTER Function
 
-Practical Tasks
+***Practical Tasks
 
-Enter and format data using bold, italic, currency, and date formats.
+--Enter and format data using bold, italic, currency, and date formats.
 
-Apply relative and absolute cell references.
+--Apply relative and absolute cell references.
 
-Classify student grades using IF formulas.
+--Classify student grades using IF formulas.
 
-Calculate discounts using nested IF formulas.
+--Calculate discounts using nested IF formulas.
 
-Count students scoring above 50 using COUNTIFS.
+--Count students scoring above 50 using COUNTIFS.
 
-Calculate total sales using SUMIFS.
+--Calculate total sales using SUMIFS.
 
-Find student names and product prices using VLOOKUP.
+--Find student names and product prices using VLOOKUP.
 
-Retrieve employee salaries using XLOOKUP.
+--Retrieve employee salaries using XLOOKUP.
 
-Extract names using text functions.
+--Extract names using text functions.
 
-Calculate age and date differences.
+--Calculate age and date differences.
 
-Filter top-performing students using FILTER.
+--Filter top-performing students using FILTER.
 
-Tools Used
+***Tools Used
 
-Microsoft Excel / WPS Office
+--Microsoft Excel / WPS Office
 
-Excel Formulas and Functions
+--Excel Formulas and Functions
 
-Data Formatting and Data Analysis
+--Data Formatting and Data Analysis
 
-Learning Outcomes
+--Learning Outcomes
 
-Understand basic and advanced Excel functions.
+--Understand basic and advanced Excel functions.
 
-Perform calculations using formulas.
+--Perform calculations using formulas.
 
-Analyze and organize data efficiently.
+--Analyze and organize data efficiently.
 
-Apply logical conditions to datasets.
+--Apply logical conditions to datasets.
 
-Search and retrieve information using lookup functions.
+--Search and retrieve information using lookup functions.
 
-Improve data management and analytical skills.
+--Improve data management and analytical skills.
 
-Conclusion
+***Conclusion
 
-This project helped me improve my practical knowledge of Microsoft Excel and understand how different Excel functions are used in real-world data analysis and business tasks.
+---This project helped me improve my practical knowledge of Microsoft Excel and understand how different Excel functions are used in real-world data analysis and business tasks.
 
-Project: PR.1 Fundamental Booster
-Domain: Data Analytics
-Tool: Microsoft Excel
+**Key Learning Outcomes
+
+---Improved Excel formula-writing skills.
+
+---Learned to analyze student and employee datasets.
+
+---Understood conditional calculations and logical functions.
+
+---Learned to search and retrieve data efficiently.
+
+---Improved data management and analytical skills.
+
+
